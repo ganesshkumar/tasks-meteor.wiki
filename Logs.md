@@ -3,5 +3,5 @@
 [01 Jan, 2017] - Added CodeClimate to the project  
 [01 Jan, 2017] - Added Redux and Blueprint  
 [02 Jan, 2017] - Blueprint CSS brought down the CodeClimate score down to 0.2  
-[02 Jan, 2017] - Removed Blueprint css from CodeClimate analysis
-[02 Jan, 2017] - Added CodeClimate issues and TravisCI built to README
+[02 Jan, 2017] - Removed Blueprint css from CodeClimate analysis  
+[02 Jan, 2017] - Added CodeClimate issues and TravisCI build   
