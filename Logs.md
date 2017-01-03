@@ -8,3 +8,4 @@
 [03 Jan, 2017] - Added Navbar to UI. [Targeting only desktop browsers first]  
 [03 Jan, 2017] - Adding redux-form and started removing accounts-ui  
 [03 Jan, 2017] - Signup is working in custom ui
+[04 Jan, 2017] - Auth module is working (signup, login and logout)
