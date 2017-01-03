@@ -5,5 +5,6 @@
 [02 Jan, 2017] - Blueprint CSS brought down the CodeClimate score down to 0.2  
 [02 Jan, 2017] - Removed Blueprint css from CodeClimate analysis  
 [02 Jan, 2017] - Added CodeClimate issues and TravisCI build 
-[03 Jan, 2017] - Added Navbar to UI. [Targeting only desktop browsers first]
+[03 Jan, 2017] - Added Navbar to UI. [Targeting only desktop browsers first]  
 [03 Jan, 2017] - Adding redux-form and started removing accounts-ui
+[03 Jan, 2017] - Signup is working in custom ui
