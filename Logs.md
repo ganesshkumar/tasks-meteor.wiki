@@ -10,3 +10,4 @@
 [03 Jan, 2017] - Signup is working in custom ui  
 [04 Jan, 2017] - Auth module is working (signup, login and logout)  
 [04 Jan, 2017] - AuthFrom streamlined with clickable text between both the forms  
+[04 Jan, 2017] - Removing duplicate checker from code climate as it complained on function calls  
